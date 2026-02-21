@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stuff - Black Line Club</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            color: #fff;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: #000;
+            padding: 0;
+            text-align: center;
+            border-bottom: 3px solid #fff;
+        }
+        
+        header h1 {
+            font-size: 3rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+        
+        nav {
+            background: #1a1a1a;
+            padding: 1rem;
+            text-align: center;
+            border-bottom: 1px solid #fff;
+        }
+        
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 1.5rem;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #888;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        
+        .page-title {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            border-bottom: 3px solid #fff;
+            padding-bottom: 1rem;
+        }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .product-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border: 2px solid #fff;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .product-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .product-card p {
+            margin-bottom: 1rem;
+        }
+        
+        .price {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #fff;
+        }
+        
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 2rem;
+            border-top: 3px solid #fff;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+    </header>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="alcohol.html">Alcohol</a>
+        <a href="beers.html">Beers</a>
+        <a href="stuff.html">Stuff</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    
+    <div class="container">
+        <h2 class="page-title">Club Merchandise</h2>
+        <p>Get your exclusive Black Line Club gear and accessories.</p>
+        
+        <div class="product-grid">
+            <div class="product-card">
+                <h3>Club T-Shirt</h3>
+                <p>Premium cotton with embroidered logo. Available in black and white.</p>
+                <p class="price">$35</p>
+            </div>
+            <div class="product-card">
+                <h3>Leather Jacket</h3>
+                <p>Genuine leather with club insignia. Limited edition.</p>
+                <p class="price">$250</p>
+            </div>
+            <div class="product-card">
+                <h3>Cap</h3>
+                <p>Adjustable snapback with embroidered club logo.</p>
+                <p class="price">$25</p>
+            </div>
+            <div class="product-card">
+                <h3>Whiskey Glasses Set</h3>
+                <p>Set of 4 premium crystal glasses with club branding.</p>
+                <p class="price">$60</p>
+            </div>
+            <div class="product-card">
+                <h3>Club Keychain</h3>
+                <p>Stainless steel with laser-etched logo.</p>
+                <p class="price">$15</p>
+            </div>
+            <div class="product-card">
+                <h3>Membership Card Holder</h3>
+                <p>Leather card holder with gold embossing.</p>
+                <p class="price">$40</p>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2026 Black Line Club. All rights reserved.</p>
+    </footer>
+</body>
+</html>
